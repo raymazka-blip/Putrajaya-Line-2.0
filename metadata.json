@@ -1,0 +1,6 @@
+{
+  "name": "Putrajaya Line",
+  "description": "Consumer transit app for MRT Putrajaya Line fare calculation, signed QR tickets, smart card travel, and station operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

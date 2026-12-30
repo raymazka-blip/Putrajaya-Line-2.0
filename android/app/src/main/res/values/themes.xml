@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.PutrajayaLine" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

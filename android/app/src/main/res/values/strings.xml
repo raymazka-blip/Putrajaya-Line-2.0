@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Putrajaya Line</string>
+    <string name="hce_service_description">Putrajaya Line Phone Transit Card</string>
+    <string name="hce_aid_description">Putrajaya Line Fare Card</string>
+</resources>
